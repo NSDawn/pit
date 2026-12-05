@@ -15,21 +15,22 @@ input.picture {
 label.picture {
     position: relative;
     display: block;
-    cursor: pointer;
+    cursor: zoom-in;
 }
 
-.picture:not(:checked)~label.picture>img {
+.picture:not(:checked) + label.picture > img {
     border: 0.5px solid #aaaaaa;
     &:hover {
         opacity: 0.8;
     }
 }
 
-.picture:checked~label.picture {
+.picture:checked + label.picture {
     position: fixed;
     inset: 0;
     background-color: rgba(30, 30, 30, 0.85);
     display: flex;
+    cursor: zoom-out;
     justify-content: center;
     align-items: center;
     z-index: 100;

@@ -88,13 +88,16 @@ label.entry_dropdown {
         outline-width: 1px; */
         flex: 1;
         padding: 0px 5px;
+        box-sizing: border-box;
+        border-right: 1px solid#000000;
     }
     & > div:first-child {
-        border-right:1px solid#000000;
+        max-width: 100%;
     }
     & > div:last-child {
         min-width: 15rem;
         flex: 0 0 auto;
+        border-right: none; /* hacky way to remove one child border idk try giving it to all children except rightmost*/
     }
     & img {
         width: 100%;
@@ -109,4 +112,18 @@ label.entry_dropdown {
 
 .entry_dropdown:checked~.entry_dropdown_content {
     display: flex;
+}
+
+.spoiler {
+    display: inline;
+    color: transparent;
+    background-color: #000000;
+    user-select: none;
+    cursor: pointer;
+    &:focus {
+        color: inherit;
+        background-color: #dddddd;
+        user-select: auto;
+        cursor: auto;
+    }
 }

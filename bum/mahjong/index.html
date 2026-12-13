@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nishant's Mahjong</title>
+</head>
+<link rel="stylesheet" href="./styles.css">
+<link rel="icon" type="x-icon" href="./assets/favicon.webp">
+<!-- fix every page -->
+<link rel="stylesheet" href="../../globalstyles.css">
+<script src="../global.js"></script>
+<body class="mahjong">
+    <header>
+    <h3>"Indian" Mahjong</h3> 
+    <h4>Nishant's work-in-progress Mahjong variant</h4>
+    <a href="../">Back</a>
+    </header>
+    <main>
+        <div class="sidebar">
+            <ol>
+                <li><a href="#introduction">Introduction</a></li>
+                <li><a href="#gameplay">Setup and Gameplay</a></li>
+                <li><a href="#scoring">Scoring</a></li>
+            </ol>
+        </div>
+        <div class="content">
+            <section id="introduction">
+                <h3>Introduction</h3>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aperiam, delectus nostrum dolores similique ullam ut est sapiente distinctio quis dolor omnis earum id veniam error laudantium eum quas! Omnis, ad.</p>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aperiam, delectus nostrum dolores similique ullam ut est sapiente distinctio quis dolor omnis earum id veniam error laudantium eum quas! Omnis, ad.</p>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aperiam, delectus nostrum dolores similique ullam ut est sapiente distinctio quis dolor omnis earum id veniam error laudantium eum quas! Omnis, ad.</p>
+            </section>
+            <section id="gameplay">
+                <h3>Setup and Gameplay</h3>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aperiam, delectus nostrum dolores similique ullam ut est sapiente distinctio quis dolor omnis earum id veniam error laudantium eum quas! Omnis, ad.</p>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aperiam, delectus nostrum dolores similique ullam ut est sapiente distinctio quis dolor omnis earum id veniam error laudantium eum quas! Omnis, ad.</p>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aperiam, delectus nostrum dolores similique ullam ut est sapiente distinctio quis dolor omnis earum id veniam error laudantium eum quas! Omnis, ad.</p>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aperiam, delectus nostrum dolores similique ullam ut est sapiente distinctio quis dolor omnis earum id veniam error laudantium eum quas! Omnis, ad.</p>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aperiam, delectus nostrum dolores similique ullam ut est sapiente distinctio quis dolor omnis earum id veniam error laudantium eum quas! Omnis, ad.</p>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aperiam, delectus nostrum dolores similique ullam ut est sapiente distinctio quis dolor omnis earum id veniam error laudantium eum quas! Omnis, ad.</p>
+            </section>
+            <section id="scoring">
+                <h3>Scoring</h3>
+                <p>
+                    Hands are scored using faan (फ़ान). 
+                    <b>Scoring is designed around a 3 faan minimum,</b> which is to say, a called hand must be worth a minimum of 3 faan.
+                </p>
+                <p>
+                    After the round ends by Mahjong, the winning player's points are calculated. Their score in chips (पैसे) is equal to the faan score, minus any penalties, then multiplied by the exhange rate to chips (usually, 3). If this player won by Self Draw (ख़ुद), chips are equally taken from all opponents, and the player won by <b>Ron/Hukm (हुक्म)</b>, all chips are taken from the robbed player.
+                </p>
+                <p>
+                    For example, the following hand: <br>
+                    🀅🀅🀅 🀔🀔🀔 🀞🀞🀞 🀋🀋🀋 🀇 calling 🀇 <br>
+                    Is worth 3 faan (2 all pungs, 1 for pung of 🀅) <br>
+
+                    However, if another player is holding 🀅, the player scores 2 points (-1 faan penalty), taking 6 chips from the robbed player.
+                </p>
+                <h4>Hands</h4>
+                <p>
+                    <b>Self Draw</b> (ख़ुद-खींच) - <b>1 faan</b>
+                    <br>
+                    Drawing the final tile to declare Mahjong.
+                </p>
+                <p>
+                    <b>Closed Hand</b> (छुपा हाथ) - <b>1 faan</b>
+                    <br>
+                    &nbsp;&nbsp; <b>Full Closed Hand</b> (पूरा हाथ) - <b>+1 faan</b>
+                    <br>
+                    &nbsp;&nbsp; ex. 🀅🀅🀅 🀔🀔🀔 🀞🀞🀞 🀋🀋🀋 🀇🀇
+                    <br>
+                    &nbsp;&nbsp; Closed hand contains at least one tile of each suit and at least one honors tile.
+                </p>
+
+                <p>
+                    <b>Kong</b> (चौका) - <b>1 faan</b>
+                    <br>
+                    ex. 🀕🀕🀕🀕
+                    <br>
+                    Any kong. Must be declared, functions as a pung.
+                </p>
+
+                <p>
+                    <b>Twin Chows</b> (छक्का) - <b>1 faan</b>
+                    <br>
+                    ex. 🀛🀜🀝🀛🀜🀝
+                    <br>
+                    Two identical chows. May function as two chows or three pairs (for seven pairs).
+                </p>
+
+                <p>
+                    <b>Special Pung</b> (खास तीन) - <b>1 faan</b>
+                    <br>
+                    Having no revealed tiles when Mahjong is declared (either by Self Draw or Ron)
+                    <br>
+                    &nbsp;&nbsp; <b>Pung of Dragons</b> (तीन चित्र) - <b>+1 faan</b>
+                    <br>
+                    &nbsp;&nbsp; ex. 🀆🀆🀆
+                    <br>
+                    &nbsp;&nbsp; Any dragon tiles.
+                    <br>
+                    &nbsp;&nbsp; <b>Pung of Round Wind</b> (तीन मौसम-वारा) - <b>+1 faan</b>
+                    <br>
+                    &nbsp;&nbsp; ex. 🀀🀀🀀
+                    <br>
+                    &nbsp;&nbsp; Pung of the round wind.
+                    <br>
+                    &nbsp;&nbsp; <b>Pung of Own Wind</b> (तीन ख़ुद-तरफ़) - <b>+1 faan</b>
+                    <br>
+                    &nbsp;&nbsp; ex. 🀀🀀🀀
+                    <br>
+                    &nbsp;&nbsp; Pung of one's own wind.
+                    <br>
+                    &nbsp;&nbsp; <b>Pung of Eights</b> (तीन आठ) - <b>+1 faan</b>
+                    <br>
+                    &nbsp;&nbsp; ex. 🀗🀗🀗	
+                    <br>
+                    &nbsp;&nbsp; Pung of eights. May allow only the Eight of Sticks.
+                    <br>
+                    During scoring, special pung points are forfeited if another player is holding the fourth tile in their hand. <b>(-1 faan)</b>
+                </p>
+                <p>
+                    <b>All Chows</b> (चार शाही) - <b>1 faan</b>
+                    <br>
+                    ex. 🀐🀑🀒 🀝🀞🀟 🀊🀋🀌 🀌🀍🀎 🀃🀃
+                    <br>
+                    Hand contains four chows.
+                </p>
+                <p>
+                    <b>All Pungs</b> (चार तीन) - <b>2 faan</b>
+                    <br>
+                    ex. 🀑🀑🀑 🀔🀔🀔 🀞🀞🀞 🀋🀋🀋 🀃🀃
+                    <br>
+                    Hand contains four pungs.
+                </p>
+                <p>
+                    <b>All Simples</b> (सादा हाथ) - <b>1 faan</b>
+                    <br>
+                    ex. 🀑🀑🀑 🀝🀞🀟 🀋🀋🀋 🀌🀍🀎 🀖🀖
+                    <br>
+                    Hand only numbered tiles from [2-8].
+                </p>
+                <p>
+                    <b>All Terminals and Honors</b> (भारी हाथ) - <b>2 faan</b>
+                    <br>
+                    ex. 🀙🀚🀛 🀂🀂🀂 🀘🀘🀘 🀍🀎🀏 🀅🀅
+                    <br>
+                    Hand with only Chows containing a 1 or 9, and pungs and pairs of honors tiles and/or 1s or 9s.
+                    <br>
+                    &nbsp;&nbsp; <b>Terminals Only</b> (अंत-भारी हाथ) - <b>+8 faan</b>
+                    <br>
+                    &nbsp;&nbsp; ex. 🀙🀚🀛 🀐🀐🀐 🀘🀘🀘 🀍🀎🀏 🀙🀙
+                    <br>
+                    &nbsp;&nbsp; Hand with only Chows containing a 1 or 9, and pungs and pairs of 1s or 9s.
+                    <br>
+                    &nbsp;&nbsp; <b>Honors Only</b> (बदरंगा हाथ) - <b>+8 faan</b>
+                    <br>
+                    &nbsp;&nbsp; ex. 🀀🀀🀀 🀆🀆🀆 🀁🀁🀁 🀄︎🀄︎🀄︎ 🀃🀃
+                    <br>
+                    &nbsp;&nbsp; Hand only containing honors tiles.
+                </p>
+
+                <p>
+                    <b>Half Flush</b> (आड़ा इकरंग) - <b>3 faan</b>
+                    <br>
+                    ex. 🀇🀈🀉 🀋🀋🀋 🀋🀌🀍 🀁🀁🀁 🀅🀅
+                    <br>
+                    All tiles are honors or of a single suit.
+                    <br>
+                    &nbsp;&nbsp; <b>Full Flush</b> (पूरा इकरंग) - <b>+3 faan</b>
+                    <br>
+                    &nbsp;&nbsp; ex. 🀑🀒🀓 🀓🀔🀕 🀕🀖🀗 🀘🀘🀘 🀐🀐
+                    <br>
+                    &nbsp;&nbsp; All tiles are of a single suit.
+                </p>
+
+                <p>
+                    <b>Seven Pairs</b> (सात जोड़े) - <b>7 faan</b>
+                    <br>
+                    ex. 🀚🀚 🀘🀘 🀑🀑 🀟🀟 🀋🀋 🀄︎🀄︎ 🀃🀃
+                    <br>
+                    During scoring, this scores -1 point for each pair if another player holds an identical tile.
+                </p>
+                <p>
+                    <b>Thirteen Orphans</b> (भारी तेरा) - <b>31 faan</b>
+                    <br>
+                    ex. 🀇 🀏 🀐 🀘 🀙 🀡 🀀 🀁 🀂 🀃 🀄︎ 🀅 🀆🀆 
+                    <br>
+                    One of each of all 13 honors tile, and one additional honors tile.
+                </p>
+                <h4>Penalties</h4>
+                <p>
+                    <b>Joker</b> (जोकर) - <b>1 faan</b>
+                    <br>
+                    ex. 🀫
+                    <br>
+                    During scoring, each player with a joker in their hand forfeits 1 point. (Whether or not they won).
+                </p>
+                <p>
+                    <b>Muck</b> (राज़) - <b>-1 faan</b>
+                    <br>
+                    During scoring, each player with a mucked tile forfeits 1 point. (Whether or not they won).
+                </p>
+                <p>
+                    <b>Thief</b> (चोर) - <b>-1 faan</b>
+                    <br>
+                    During scoring, if only one player has an open hand, they forfeit 1 point. (Whether or not they won).
+                </p>
+
+                <p>
+                    <b>No Tenpai Draw</b> (बिनतयारी) - <b>-1 faan</b>
+                    <br>
+                    After an exhaustive draw, each player not in tenpai forfeits 1 faan. This penalty is paid to only other players in tenpai. If no players are in tenpai, this penalty is skipped.
+                </p>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
